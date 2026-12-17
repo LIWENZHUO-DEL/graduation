@@ -1,0 +1,2432 @@
+{
+  "DB15K": [
+    {
+      "seed": 2024,
+      "rows": 79222,
+      "unique": 79222,
+      "entities": 12842,
+      "relations": 279,
+      "availability": [
+        [
+          "(True, False)",
+          272
+        ],
+        [
+          "(True, True)",
+          12570
+        ]
+      ],
+      "multi_query_count": 20769,
+      "total_queries": 75105,
+      "multi_directed": 104108,
+      "held_directed": 31688,
+      "coverage": {
+        "cold": 11721,
+        "cold_seen_role": 8247,
+        "cold_matched": 6441,
+        "cold_matched_T": 5272,
+        "warm": 19967,
+        "warm_seen_role": 11720,
+        "warm_matched": 11465,
+        "warm_matched_T": 5652,
+        "warm_matched_H": 5813,
+        "cold_matched_H": 1169,
+        "novel_matched": 8244
+      },
+      "scores": {
+        "real": {
+          "raw": {
+            "n": 11465,
+            "ties": 662,
+            "win": 0.6312254688181421,
+            "query_macro": 0.6379056917100348,
+            "queries": 7395
+          },
+          "text": {
+            "n": 11465,
+            "ties": 439,
+            "win": 0.6802878325337985,
+            "query_macro": 0.6920928948385041,
+            "queries": 7395
+          },
+          "image": {
+            "n": 11465,
+            "ties": 2424,
+            "win": 0.5492368076755343,
+            "query_macro": 0.5452356574435957,
+            "queries": 7395
+          },
+          "both": {
+            "n": 11465,
+            "ties": 208,
+            "win": 0.6639337112952464,
+            "query_macro": 0.6732228596810224,
+            "queries": 7395
+          },
+          "global_idf": {
+            "n": 11465,
+            "ties": 207,
+            "win": 0.6692978630614915,
+            "query_macro": 0.6765755808857382,
+            "queries": 7395
+          },
+          "role_idf": {
+            "n": 11465,
+            "ties": 208,
+            "win": 0.6634976013955517,
+            "query_macro": 0.6711140312153051,
+            "queries": 7395
+          },
+          "global_lift": {
+            "n": 11465,
+            "ties": 207,
+            "win": 0.6695595290013083,
+            "query_macro": 0.677898312644479,
+            "queries": 7395
+          },
+          "quarter_image": {
+            "n": 11465,
+            "ties": 208,
+            "win": 0.6826864369821195,
+            "query_macro": 0.6945370003173329,
+            "queries": 7395
+          },
+          "novel_raw": {
+            "n": 8244,
+            "ties": 217,
+            "win": 0.7654657933042213,
+            "query_macro": 0.8171532426353506,
+            "queries": 3485
+          },
+          "novel_text": {
+            "n": 8244,
+            "ties": 177,
+            "win": 0.7748059194565745,
+            "query_macro": 0.8128606804274886,
+            "queries": 3485
+          },
+          "novel_image": {
+            "n": 8244,
+            "ties": 1284,
+            "win": 0.6424065987384765,
+            "query_macro": 0.6510798518488391,
+            "queries": 3485
+          },
+          "novel_both": {
+            "n": 8244,
+            "ties": 101,
+            "win": 0.7665574963609898,
+            "query_macro": 0.804737445637877,
+            "queries": 3485
+          },
+          "novel_global_idf": {
+            "n": 8244,
+            "ties": 100,
+            "win": 0.7926977195536148,
+            "query_macro": 0.8439752734005598,
+            "queries": 3485
+          },
+          "novel_role_idf": {
+            "n": 8244,
+            "ties": 101,
+            "win": 0.7608563803978651,
+            "query_macro": 0.8041984404378151,
+            "queries": 3485
+          },
+          "novel_global_lift": {
+            "n": 8244,
+            "ties": 100,
+            "win": 0.7981562348374576,
+            "query_macro": 0.8392167891453098,
+            "queries": 3485
+          },
+          "novel_quarter_image": {
+            "n": 8244,
+            "ties": 101,
+            "win": 0.7818413391557496,
+            "query_macro": 0.8225103751552976,
+            "queries": 3485
+          }
+        },
+        "shuffle": {
+          "raw": {
+            "n": 11465,
+            "ties": 1207,
+            "win": 0.5117749672917575,
+            "query_macro": 0.5135700162072431,
+            "queries": 7395
+          },
+          "text": {
+            "n": 11465,
+            "ties": 1177,
+            "win": 0.5043610989969473,
+            "query_macro": 0.5040922589832888,
+            "queries": 7395
+          },
+          "image": {
+            "n": 11465,
+            "ties": 3677,
+            "win": 0.5049716528565198,
+            "query_macro": 0.5056681784822469,
+            "queries": 7395
+          },
+          "both": {
+            "n": 11465,
+            "ties": 710,
+            "win": 0.5090274749236807,
+            "query_macro": 0.5106647799168913,
+            "queries": 7395
+          },
+          "global_idf": {
+            "n": 11465,
+            "ties": 708,
+            "win": 0.5087658089838639,
+            "query_macro": 0.5112487918058807,
+            "queries": 7395
+          },
+          "role_idf": {
+            "n": 11465,
+            "ties": 710,
+            "win": 0.5076319232446577,
+            "query_macro": 0.5108788754209297,
+            "queries": 7395
+          },
+          "global_lift": {
+            "n": 11465,
+            "ties": 708,
+            "win": 0.5101613606628871,
+            "query_macro": 0.5123544741317196,
+            "queries": 7395
+          },
+          "quarter_image": {
+            "n": 11465,
+            "ties": 710,
+            "win": 0.5101613606628871,
+            "query_macro": 0.510497441285024,
+            "queries": 7395
+          },
+          "novel_raw": {
+            "n": 8244,
+            "ties": 564,
+            "win": 0.5016982047549733,
+            "query_macro": 0.5013377022678436,
+            "queries": 3485
+          },
+          "novel_text": {
+            "n": 8244,
+            "ties": 524,
+            "win": 0.5032751091703057,
+            "query_macro": 0.5081485691672555,
+            "queries": 3485
+          },
+          "novel_image": {
+            "n": 8244,
+            "ties": 1745,
+            "win": 0.49569383794274624,
+            "query_macro": 0.4982065454038199,
+            "queries": 3485
+          },
+          "novel_both": {
+            "n": 8244,
+            "ties": 346,
+            "win": 0.5032751091703057,
+            "query_macro": 0.5040105252267203,
+            "queries": 3485
+          },
+          "novel_global_idf": {
+            "n": 8244,
+            "ties": 345,
+            "win": 0.4996967491508976,
+            "query_macro": 0.5060324226277666,
+            "queries": 3485
+          },
+          "novel_role_idf": {
+            "n": 8244,
+            "ties": 346,
+            "win": 0.4983017952450267,
+            "query_macro": 0.5059409292607213,
+            "queries": 3485
+          },
+          "novel_global_lift": {
+            "n": 8244,
+            "ties": 345,
+            "win": 0.5032144590004852,
+            "query_macro": 0.505347567438035,
+            "queries": 3485
+          },
+          "novel_quarter_image": {
+            "n": 8244,
+            "ties": 346,
+            "win": 0.5006065016982048,
+            "query_macro": 0.5022800705591184,
+            "queries": 3485
+          }
+        }
+      }
+    },
+    {
+      "seed": 2025,
+      "rows": 79222,
+      "unique": 79222,
+      "entities": 12842,
+      "relations": 279,
+      "availability": [
+        [
+          "(True, False)",
+          272
+        ],
+        [
+          "(True, True)",
+          12570
+        ]
+      ],
+      "multi_query_count": 20769,
+      "total_queries": 75105,
+      "multi_directed": 104108,
+      "held_directed": 31688,
+      "coverage": {
+        "cold": 11779,
+        "cold_seen_role": 8309,
+        "cold_matched": 6489,
+        "cold_matched_T": 5358,
+        "warm": 19909,
+        "warm_seen_role": 11600,
+        "warm_matched": 11364,
+        "warm_matched_T": 5587,
+        "warm_matched_H": 5777,
+        "cold_matched_H": 1131,
+        "novel_matched": 8309
+      },
+      "scores": {
+        "real": {
+          "raw": {
+            "n": 11364,
+            "ties": 597,
+            "win": 0.6413674762407603,
+            "query_macro": 0.6492413190397934,
+            "queries": 7304
+          },
+          "text": {
+            "n": 11364,
+            "ties": 404,
+            "win": 0.684706089405139,
+            "query_macro": 0.6969052807935667,
+            "queries": 7304
+          },
+          "image": {
+            "n": 11364,
+            "ties": 2374,
+            "win": 0.5549982400563181,
+            "query_macro": 0.550514306119386,
+            "queries": 7304
+          },
+          "both": {
+            "n": 11364,
+            "ties": 168,
+            "win": 0.6638507567757832,
+            "query_macro": 0.6756204784883248,
+            "queries": 7304
+          },
+          "global_idf": {
+            "n": 11364,
+            "ties": 167,
+            "win": 0.6739264343541007,
+            "query_macro": 0.6845547464349552,
+            "queries": 7304
+          },
+          "role_idf": {
+            "n": 11364,
+            "ties": 168,
+            "win": 0.6671946497712073,
+            "query_macro": 0.6778104223077016,
+            "queries": 7304
+          },
+          "global_lift": {
+            "n": 11364,
+            "ties": 167,
+            "win": 0.6725184794086589,
+            "query_macro": 0.684863863419134,
+            "queries": 7304
+          },
+          "quarter_image": {
+            "n": 11364,
+            "ties": 168,
+            "win": 0.6897219288982752,
+            "query_macro": 0.7038118226497718,
+            "queries": 7304
+          },
+          "novel_raw": {
+            "n": 8309,
+            "ties": 227,
+            "win": 0.7674208689372969,
+            "query_macro": 0.8217663078071249,
+            "queries": 3449
+          },
+          "novel_text": {
+            "n": 8309,
+            "ties": 169,
+            "win": 0.7740401973763389,
+            "query_macro": 0.816468077395359,
+            "queries": 3449
+          },
+          "novel_image": {
+            "n": 8309,
+            "ties": 1338,
+            "win": 0.6419545071609098,
+            "query_macro": 0.6516689242551003,
+            "queries": 3449
+          },
+          "novel_both": {
+            "n": 8309,
+            "ties": 101,
+            "win": 0.7679022746419545,
+            "query_macro": 0.8122577108465836,
+            "queries": 3449
+          },
+          "novel_global_idf": {
+            "n": 8309,
+            "ties": 98,
+            "win": 0.7949211698158624,
+            "query_macro": 0.8505941491201507,
+            "queries": 3449
+          },
+          "novel_role_idf": {
+            "n": 8309,
+            "ties": 101,
+            "win": 0.7623661090383921,
+            "query_macro": 0.8125521698399663,
+            "queries": 3449
+          },
+          "novel_global_lift": {
+            "n": 8309,
+            "ties": 98,
+            "win": 0.7975689011914792,
+            "query_macro": 0.8487573150222152,
+            "queries": 3449
+          },
+          "novel_quarter_image": {
+            "n": 8309,
+            "ties": 101,
+            "win": 0.7833072571909977,
+            "query_macro": 0.8287418876049094,
+            "queries": 3449
+          }
+        },
+        "shuffle": {
+          "raw": {
+            "n": 11364,
+            "ties": 1202,
+            "win": 0.49111228440689897,
+            "query_macro": 0.4906230514731481,
+            "queries": 7304
+          },
+          "text": {
+            "n": 11364,
+            "ties": 1269,
+            "win": 0.497580077437522,
+            "query_macro": 0.499297220067987,
+            "queries": 7304
+          },
+          "image": {
+            "n": 11364,
+            "ties": 3521,
+            "win": 0.4917722632875748,
+            "query_macro": 0.4890144165895725,
+            "queries": 7304
+          },
+          "both": {
+            "n": 11364,
+            "ties": 718,
+            "win": 0.4901443153819078,
+            "query_macro": 0.4872273436827556,
+            "queries": 7304
+          },
+          "global_idf": {
+            "n": 11364,
+            "ties": 715,
+            "win": 0.493532206969377,
+            "query_macro": 0.49043731087401304,
+            "queries": 7304
+          },
+          "role_idf": {
+            "n": 11364,
+            "ties": 717,
+            "win": 0.4917722632875748,
+            "query_macro": 0.4901905374644894,
+            "queries": 7304
+          },
+          "global_lift": {
+            "n": 11364,
+            "ties": 715,
+            "win": 0.4910682858148539,
+            "query_macro": 0.4880794521547905,
+            "queries": 7304
+          },
+          "quarter_image": {
+            "n": 11364,
+            "ties": 718,
+            "win": 0.4891763463569166,
+            "query_macro": 0.4852693475089752,
+            "queries": 7304
+          },
+          "novel_raw": {
+            "n": 8309,
+            "ties": 564,
+            "win": 0.5130581297388374,
+            "query_macro": 0.5062724108540864,
+            "queries": 3449
+          },
+          "novel_text": {
+            "n": 8309,
+            "ties": 485,
+            "win": 0.5109519797809604,
+            "query_macro": 0.5100761868415741,
+            "queries": 3449
+          },
+          "novel_image": {
+            "n": 8309,
+            "ties": 1781,
+            "win": 0.5043326513419184,
+            "query_macro": 0.5056555388880417,
+            "queries": 3449
+          },
+          "novel_both": {
+            "n": 8309,
+            "ties": 318,
+            "win": 0.5077626669876038,
+            "query_macro": 0.511767523438428,
+            "queries": 3449
+          },
+          "novel_global_idf": {
+            "n": 8309,
+            "ties": 318,
+            "win": 0.5110121554940426,
+            "query_macro": 0.5123589837043435,
+            "queries": 3449
+          },
+          "novel_role_idf": {
+            "n": 8309,
+            "ties": 318,
+            "win": 0.5114935611987002,
+            "query_macro": 0.5104533665993908,
+            "queries": 3449
+          },
+          "novel_global_lift": {
+            "n": 8309,
+            "ties": 318,
+            "win": 0.505114935611987,
+            "query_macro": 0.5104444207916357,
+            "queries": 3449
+          },
+          "novel_quarter_image": {
+            "n": 8309,
+            "ties": 318,
+            "win": 0.508725478396919,
+            "query_macro": 0.5086805568858402,
+            "queries": 3449
+          }
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "rows": 79222,
+      "unique": 79222,
+      "entities": 12842,
+      "relations": 279,
+      "availability": [
+        [
+          "(True, False)",
+          272
+        ],
+        [
+          "(True, True)",
+          12570
+        ]
+      ],
+      "multi_query_count": 20769,
+      "total_queries": 75105,
+      "multi_directed": 104108,
+      "held_directed": 31688,
+      "coverage": {
+        "warm": 19852,
+        "warm_seen_role": 11560,
+        "warm_matched": 11314,
+        "warm_matched_T": 5565,
+        "warm_matched_H": 5749,
+        "cold": 11836,
+        "cold_seen_role": 8292,
+        "cold_matched": 6460,
+        "cold_matched_H": 1121,
+        "cold_matched_T": 5339,
+        "novel_matched": 8292
+      },
+      "scores": {
+        "real": {
+          "raw": {
+            "n": 11314,
+            "ties": 671,
+            "win": 0.6373961463673326,
+            "query_macro": 0.6400830213244927,
+            "queries": 7245
+          },
+          "text": {
+            "n": 11314,
+            "ties": 417,
+            "win": 0.6844175357963584,
+            "query_macro": 0.6955654356789949,
+            "queries": 7245
+          },
+          "image": {
+            "n": 11314,
+            "ties": 2355,
+            "win": 0.5533409934594308,
+            "query_macro": 0.54678531480365,
+            "queries": 7245
+          },
+          "both": {
+            "n": 11314,
+            "ties": 209,
+            "win": 0.6591391196747393,
+            "query_macro": 0.668854209471477,
+            "queries": 7245
+          },
+          "global_idf": {
+            "n": 11314,
+            "ties": 208,
+            "win": 0.6704967297153969,
+            "query_macro": 0.6740476918250401,
+            "queries": 7245
+          },
+          "role_idf": {
+            "n": 11314,
+            "ties": 209,
+            "win": 0.6629397207000177,
+            "query_macro": 0.6690468733334375,
+            "queries": 7245
+          },
+          "global_lift": {
+            "n": 11314,
+            "ties": 208,
+            "win": 0.6668729008308291,
+            "query_macro": 0.6759426143687934,
+            "queries": 7245
+          },
+          "quarter_image": {
+            "n": 11314,
+            "ties": 209,
+            "win": 0.6856549407813328,
+            "query_macro": 0.6967919038631081,
+            "queries": 7245
+          },
+          "novel_raw": {
+            "n": 8292,
+            "ties": 203,
+            "win": 0.7647732754462132,
+            "query_macro": 0.8179713314765816,
+            "queries": 3494
+          },
+          "novel_text": {
+            "n": 8292,
+            "ties": 148,
+            "win": 0.7841292812349252,
+            "query_macro": 0.8208366261882112,
+            "queries": 3494
+          },
+          "novel_image": {
+            "n": 8292,
+            "ties": 1268,
+            "win": 0.6499035214664737,
+            "query_macro": 0.6580352629299139,
+            "queries": 3494
+          },
+          "novel_both": {
+            "n": 8292,
+            "ties": 88,
+            "win": 0.7721900627110468,
+            "query_macro": 0.8111283095322238,
+            "queries": 3494
+          },
+          "novel_global_idf": {
+            "n": 8292,
+            "ties": 87,
+            "win": 0.7927520501688374,
+            "query_macro": 0.8512406252653816,
+            "queries": 3494
+          },
+          "novel_role_idf": {
+            "n": 8292,
+            "ties": 88,
+            "win": 0.7616980221900627,
+            "query_macro": 0.8111071091648618,
+            "queries": 3494
+          },
+          "novel_global_lift": {
+            "n": 8292,
+            "ties": 87,
+            "win": 0.799264351181862,
+            "query_macro": 0.8430510794840113,
+            "queries": 3494
+          },
+          "novel_quarter_image": {
+            "n": 8292,
+            "ties": 88,
+            "win": 0.788712011577424,
+            "query_macro": 0.8277196055309732,
+            "queries": 3494
+          }
+        },
+        "shuffle": {
+          "raw": {
+            "n": 11314,
+            "ties": 1269,
+            "win": 0.4878469153261446,
+            "query_macro": 0.4815301166102624,
+            "queries": 7245
+          },
+          "text": {
+            "n": 11314,
+            "ties": 1148,
+            "win": 0.49672971539685346,
+            "query_macro": 0.4898626628570557,
+            "queries": 7245
+          },
+          "image": {
+            "n": 11314,
+            "ties": 3562,
+            "win": 0.500265158211066,
+            "query_macro": 0.49538928865646215,
+            "queries": 7245
+          },
+          "both": {
+            "n": 11314,
+            "ties": 737,
+            "win": 0.4936803959695952,
+            "query_macro": 0.48782704860336035,
+            "queries": 7245
+          },
+          "global_idf": {
+            "n": 11314,
+            "ties": 734,
+            "win": 0.48912851334629665,
+            "query_macro": 0.48705898382039986,
+            "queries": 7245
+          },
+          "role_idf": {
+            "n": 11314,
+            "ties": 736,
+            "win": 0.48992398797949444,
+            "query_macro": 0.48855925251185944,
+            "queries": 7245
+          },
+          "global_lift": {
+            "n": 11314,
+            "ties": 734,
+            "win": 0.4942549054269047,
+            "query_macro": 0.48944783702642597,
+            "queries": 7245
+          },
+          "quarter_image": {
+            "n": 11314,
+            "ties": 737,
+            "win": 0.49403394025101643,
+            "query_macro": 0.48788919906688816,
+            "queries": 7245
+          },
+          "novel_raw": {
+            "n": 8292,
+            "ties": 514,
+            "win": 0.5100096478533527,
+            "query_macro": 0.5059987284221932,
+            "queries": 3494
+          },
+          "novel_text": {
+            "n": 8292,
+            "ties": 440,
+            "win": 0.49951760733236855,
+            "query_macro": 0.4988349778151782,
+            "queries": 3494
+          },
+          "novel_image": {
+            "n": 8292,
+            "ties": 1712,
+            "win": 0.5037385431741438,
+            "query_macro": 0.49956301958832366,
+            "queries": 3494
+          },
+          "novel_both": {
+            "n": 8292,
+            "ties": 289,
+            "win": 0.5085021707670043,
+            "query_macro": 0.512475726249453,
+            "queries": 3494
+          },
+          "novel_global_idf": {
+            "n": 8292,
+            "ties": 289,
+            "win": 0.5019898697539797,
+            "query_macro": 0.508701951287742,
+            "queries": 3494
+          },
+          "novel_role_idf": {
+            "n": 8292,
+            "ties": 289,
+            "win": 0.5059696092619392,
+            "query_macro": 0.510415094191617,
+            "queries": 3494
+          },
+          "novel_global_lift": {
+            "n": 8292,
+            "ties": 289,
+            "win": 0.5083815726000965,
+            "query_macro": 0.5124244113219735,
+            "queries": 3494
+          },
+          "novel_quarter_image": {
+            "n": 8292,
+            "ties": 289,
+            "win": 0.502713458755427,
+            "query_macro": 0.5029390014173445,
+            "queries": 3494
+          }
+        }
+      }
+    }
+  ],
+  "MKG-W": [
+    {
+      "seed": 2024,
+      "rows": 34196,
+      "unique": 34196,
+      "entities": 15000,
+      "relations": 169,
+      "availability": [
+        [
+          "(False, False)",
+          373
+        ],
+        [
+          "(False, True)",
+          477
+        ],
+        [
+          "(True, False)",
+          5668
+        ],
+        [
+          "(True, True)",
+          8482
+        ]
+      ],
+      "multi_query_count": 6961,
+      "total_queries": 36593,
+      "multi_directed": 38760,
+      "held_directed": 13678,
+      "coverage": {
+        "cold": 6157,
+        "cold_seen_role": 4691,
+        "cold_matched": 3036,
+        "cold_matched_T": 2959,
+        "warm": 7521,
+        "cold_matched_H": 77,
+        "warm_seen_role": 2830,
+        "warm_matched": 2752,
+        "warm_matched_T": 1345,
+        "warm_matched_H": 1407,
+        "novel_matched": 4691
+      },
+      "scores": {
+        "real": {
+          "raw": {
+            "n": 2752,
+            "ties": 351,
+            "win": 0.651344476744186,
+            "query_macro": 0.646129747445537,
+            "queries": 1976
+          },
+          "text": {
+            "n": 2752,
+            "ties": 294,
+            "win": 0.6842296511627907,
+            "query_macro": 0.6773717145427671,
+            "queries": 1976
+          },
+          "image": {
+            "n": 2752,
+            "ties": 1508,
+            "win": 0.5617732558139535,
+            "query_macro": 0.5573793257181415,
+            "queries": 1976
+          },
+          "both": {
+            "n": 2752,
+            "ties": 187,
+            "win": 0.6869549418604651,
+            "query_macro": 0.6832032003084635,
+            "queries": 1976
+          },
+          "global_idf": {
+            "n": 2752,
+            "ties": 187,
+            "win": 0.6894985465116279,
+            "query_macro": 0.6810435543988176,
+            "queries": 1976
+          },
+          "role_idf": {
+            "n": 2752,
+            "ties": 187,
+            "win": 0.692405523255814,
+            "query_macro": 0.6837881964526701,
+            "queries": 1976
+          },
+          "global_lift": {
+            "n": 2752,
+            "ties": 187,
+            "win": 0.6862281976744186,
+            "query_macro": 0.681091751815436,
+            "queries": 1976
+          },
+          "quarter_image": {
+            "n": 2752,
+            "ties": 187,
+            "win": 0.6960392441860465,
+            "query_macro": 0.6889055571621361,
+            "queries": 1976
+          },
+          "novel_raw": {
+            "n": 4691,
+            "ties": 308,
+            "win": 0.831166062673204,
+            "query_macro": 0.8292860240142265,
+            "queries": 1947
+          },
+          "novel_text": {
+            "n": 4691,
+            "ties": 374,
+            "win": 0.8211468769985077,
+            "query_macro": 0.8163065975028339,
+            "queries": 1947
+          },
+          "novel_image": {
+            "n": 4691,
+            "ties": 2304,
+            "win": 0.6365380515881475,
+            "query_macro": 0.6196281940019694,
+            "queries": 1947
+          },
+          "novel_both": {
+            "n": 4691,
+            "ties": 217,
+            "win": 0.8376678746535919,
+            "query_macro": 0.8353009789814354,
+            "queries": 1947
+          },
+          "novel_global_idf": {
+            "n": 4691,
+            "ties": 215,
+            "win": 0.8722020891068003,
+            "query_macro": 0.8615289753479135,
+            "queries": 1947
+          },
+          "novel_role_idf": {
+            "n": 4691,
+            "ties": 217,
+            "win": 0.8449157962055,
+            "query_macro": 0.8346660936535625,
+            "queries": 1947
+          },
+          "novel_global_lift": {
+            "n": 4691,
+            "ties": 215,
+            "win": 0.8707098699637604,
+            "query_macro": 0.8592365995128944,
+            "queries": 1947
+          },
+          "novel_quarter_image": {
+            "n": 4691,
+            "ties": 217,
+            "win": 0.8380942229801748,
+            "query_macro": 0.8358882919865571,
+            "queries": 1947
+          }
+        },
+        "shuffle": {
+          "raw": {
+            "n": 2752,
+            "ties": 574,
+            "win": 0.49382267441860467,
+            "query_macro": 0.4932728455754772,
+            "queries": 1976
+          },
+          "text": {
+            "n": 2752,
+            "ties": 488,
+            "win": 0.48655523255813954,
+            "query_macro": 0.49053503148897887,
+            "queries": 1976
+          },
+          "image": {
+            "n": 2752,
+            "ties": 1791,
+            "win": 0.490734011627907,
+            "query_macro": 0.4928927888631836,
+            "queries": 1976
+          },
+          "both": {
+            "n": 2752,
+            "ties": 387,
+            "win": 0.4863735465116279,
+            "query_macro": 0.48823219908746224,
+            "queries": 1976
+          },
+          "global_idf": {
+            "n": 2752,
+            "ties": 386,
+            "win": 0.48546511627906974,
+            "query_macro": 0.48914594177752074,
+            "queries": 1976
+          },
+          "role_idf": {
+            "n": 2752,
+            "ties": 387,
+            "win": 0.4856468023255814,
+            "query_macro": 0.4896230962020436,
+            "queries": 1976
+          },
+          "global_lift": {
+            "n": 2752,
+            "ties": 386,
+            "win": 0.485828488372093,
+            "query_macro": 0.487279095173832,
+            "queries": 1976
+          },
+          "quarter_image": {
+            "n": 2752,
+            "ties": 387,
+            "win": 0.4863735465116279,
+            "query_macro": 0.4887296365914787,
+            "queries": 1976
+          },
+          "novel_raw": {
+            "n": 4691,
+            "ties": 534,
+            "win": 0.5043700703474738,
+            "query_macro": 0.49909011029172284,
+            "queries": 1947
+          },
+          "novel_text": {
+            "n": 4691,
+            "ties": 561,
+            "win": 0.4950969942442976,
+            "query_macro": 0.4943224477269786,
+            "queries": 1947
+          },
+          "novel_image": {
+            "n": 4691,
+            "ties": 2541,
+            "win": 0.5040503091025368,
+            "query_macro": 0.498819475378529,
+            "queries": 1947
+          },
+          "novel_both": {
+            "n": 4691,
+            "ties": 373,
+            "win": 0.49658921338733747,
+            "query_macro": 0.48897473851658146,
+            "queries": 1947
+          },
+          "novel_global_idf": {
+            "n": 4691,
+            "ties": 371,
+            "win": 0.4991473033468344,
+            "query_macro": 0.48747572325005356,
+            "queries": 1947
+          },
+          "novel_role_idf": {
+            "n": 4691,
+            "ties": 374,
+            "win": 0.49840119377531444,
+            "query_macro": 0.486775015907144,
+            "queries": 1947
+          },
+          "novel_global_lift": {
+            "n": 4691,
+            "ties": 371,
+            "win": 0.49722873587721167,
+            "query_macro": 0.4912633620312436,
+            "queries": 1947
+          },
+          "novel_quarter_image": {
+            "n": 4691,
+            "ties": 373,
+            "win": 0.49658921338733747,
+            "query_macro": 0.4921062482732703,
+            "queries": 1947
+          }
+        }
+      }
+    },
+    {
+      "seed": 2025,
+      "rows": 34196,
+      "unique": 34196,
+      "entities": 15000,
+      "relations": 169,
+      "availability": [
+        [
+          "(False, False)",
+          373
+        ],
+        [
+          "(False, True)",
+          477
+        ],
+        [
+          "(True, False)",
+          5668
+        ],
+        [
+          "(True, True)",
+          8482
+        ]
+      ],
+      "multi_query_count": 6961,
+      "total_queries": 36593,
+      "multi_directed": 38760,
+      "held_directed": 13678,
+      "coverage": {
+        "warm": 7474,
+        "warm_seen_role": 2736,
+        "warm_matched": 2656,
+        "warm_matched_T": 1296,
+        "warm_matched_H": 1360,
+        "cold": 6204,
+        "cold_seen_role": 4738,
+        "cold_matched": 3053,
+        "cold_matched_T": 2982,
+        "cold_matched_H": 71,
+        "novel_matched": 4736
+      },
+      "scores": {
+        "real": {
+          "raw": {
+            "n": 2656,
+            "ties": 344,
+            "win": 0.6483433734939759,
+            "query_macro": 0.6479935076103807,
+            "queries": 1938
+          },
+          "text": {
+            "n": 2656,
+            "ties": 287,
+            "win": 0.6858057228915663,
+            "query_macro": 0.6755882017878921,
+            "queries": 1938
+          },
+          "image": {
+            "n": 2656,
+            "ties": 1431,
+            "win": 0.5577936746987951,
+            "query_macro": 0.5534906506462234,
+            "queries": 1938
+          },
+          "both": {
+            "n": 2656,
+            "ties": 183,
+            "win": 0.6944653614457831,
+            "query_macro": 0.6839907254767936,
+            "queries": 1938
+          },
+          "global_idf": {
+            "n": 2656,
+            "ties": 181,
+            "win": 0.6775225903614458,
+            "query_macro": 0.6709014626584286,
+            "queries": 1938
+          },
+          "role_idf": {
+            "n": 2656,
+            "ties": 183,
+            "win": 0.6835466867469879,
+            "query_macro": 0.675283127605109,
+            "queries": 1938
+          },
+          "global_lift": {
+            "n": 2656,
+            "ties": 181,
+            "win": 0.6929593373493976,
+            "query_macro": 0.684725628688477,
+            "queries": 1938
+          },
+          "quarter_image": {
+            "n": 2656,
+            "ties": 183,
+            "win": 0.6997364457831325,
+            "query_macro": 0.689851187684005,
+            "queries": 1938
+          },
+          "novel_raw": {
+            "n": 4736,
+            "ties": 307,
+            "win": 0.8288640202702703,
+            "query_macro": 0.8359649642664309,
+            "queries": 1966
+          },
+          "novel_text": {
+            "n": 4736,
+            "ties": 395,
+            "win": 0.8185177364864865,
+            "query_macro": 0.8337278154131739,
+            "queries": 1966
+          },
+          "novel_image": {
+            "n": 4736,
+            "ties": 2264,
+            "win": 0.6378800675675675,
+            "query_macro": 0.6238962804781695,
+            "queries": 1966
+          },
+          "novel_both": {
+            "n": 4736,
+            "ties": 223,
+            "win": 0.8341427364864865,
+            "query_macro": 0.8463062412348314,
+            "queries": 1966
+          },
+          "novel_global_idf": {
+            "n": 4736,
+            "ties": 222,
+            "win": 0.8688766891891891,
+            "query_macro": 0.8665149518456294,
+            "queries": 1966
+          },
+          "novel_role_idf": {
+            "n": 4736,
+            "ties": 223,
+            "win": 0.8322423986486487,
+            "query_macro": 0.8360029919100371,
+            "queries": 1966
+          },
+          "novel_global_lift": {
+            "n": 4736,
+            "ties": 222,
+            "win": 0.8680320945945946,
+            "query_macro": 0.8647078774648592,
+            "queries": 1966
+          },
+          "novel_quarter_image": {
+            "n": 4736,
+            "ties": 223,
+            "win": 0.836254222972973,
+            "query_macro": 0.8485813920381101,
+            "queries": 1966
+          }
+        },
+        "shuffle": {
+          "raw": {
+            "n": 2656,
+            "ties": 500,
+            "win": 0.5094126506024096,
+            "query_macro": 0.5119814353173486,
+            "queries": 1938
+          },
+          "text": {
+            "n": 2656,
+            "ties": 466,
+            "win": 0.5052710843373494,
+            "query_macro": 0.5087128471803395,
+            "queries": 1938
+          },
+          "image": {
+            "n": 2656,
+            "ties": 1731,
+            "win": 0.5028237951807228,
+            "query_macro": 0.5026493930905696,
+            "queries": 1938
+          },
+          "both": {
+            "n": 2656,
+            "ties": 352,
+            "win": 0.5060240963855421,
+            "query_macro": 0.5110710711716904,
+            "queries": 1938
+          },
+          "global_idf": {
+            "n": 2656,
+            "ties": 352,
+            "win": 0.5052710843373494,
+            "query_macro": 0.5104379710416862,
+            "queries": 1938
+          },
+          "role_idf": {
+            "n": 2656,
+            "ties": 352,
+            "win": 0.5067771084337349,
+            "query_macro": 0.5122857276882045,
+            "queries": 1938
+          },
+          "global_lift": {
+            "n": 2656,
+            "ties": 352,
+            "win": 0.5045180722891566,
+            "query_macro": 0.5081083948731008,
+            "queries": 1938
+          },
+          "quarter_image": {
+            "n": 2656,
+            "ties": 352,
+            "win": 0.5045180722891566,
+            "query_macro": 0.5094972837619897,
+            "queries": 1938
+          },
+          "novel_raw": {
+            "n": 4736,
+            "ties": 588,
+            "win": 0.49641047297297297,
+            "query_macro": 0.5049034146504835,
+            "queries": 1966
+          },
+          "novel_text": {
+            "n": 4736,
+            "ties": 629,
+            "win": 0.49799408783783783,
+            "query_macro": 0.4923794186913885,
+            "queries": 1966
+          },
+          "novel_image": {
+            "n": 4736,
+            "ties": 2534,
+            "win": 0.49619932432432434,
+            "query_macro": 0.4994558099545301,
+            "queries": 1966
+          },
+          "novel_both": {
+            "n": 4736,
+            "ties": 434,
+            "win": 0.4934543918918919,
+            "query_macro": 0.49284332199887626,
+            "queries": 1966
+          },
+          "novel_global_idf": {
+            "n": 4736,
+            "ties": 431,
+            "win": 0.4899704391891892,
+            "query_macro": 0.48865198185655656,
+            "queries": 1966
+          },
+          "novel_role_idf": {
+            "n": 4736,
+            "ties": 433,
+            "win": 0.48828125,
+            "query_macro": 0.49263787485865085,
+            "queries": 1966
+          },
+          "novel_global_lift": {
+            "n": 4736,
+            "ties": 431,
+            "win": 0.4944045608108108,
+            "query_macro": 0.49129768143331015,
+            "queries": 1966
+          },
+          "novel_quarter_image": {
+            "n": 4736,
+            "ties": 434,
+            "win": 0.49493243243243246,
+            "query_macro": 0.49139895033713155,
+            "queries": 1966
+          }
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "rows": 34196,
+      "unique": 34196,
+      "entities": 15000,
+      "relations": 169,
+      "availability": [
+        [
+          "(False, False)",
+          373
+        ],
+        [
+          "(False, True)",
+          477
+        ],
+        [
+          "(True, False)",
+          5668
+        ],
+        [
+          "(True, True)",
+          8482
+        ]
+      ],
+      "multi_query_count": 6961,
+      "total_queries": 36593,
+      "multi_directed": 38760,
+      "held_directed": 13678,
+      "coverage": {
+        "cold": 6170,
+        "cold_seen_role": 4746,
+        "cold_matched": 3018,
+        "cold_matched_T": 2938,
+        "warm": 7508,
+        "warm_seen_role": 2762,
+        "warm_matched": 2665,
+        "warm_matched_T": 1296,
+        "warm_matched_H": 1369,
+        "cold_matched_H": 80,
+        "novel_matched": 4746
+      },
+      "scores": {
+        "real": {
+          "raw": {
+            "n": 2665,
+            "ties": 364,
+            "win": 0.6378986866791745,
+            "query_macro": 0.6312993594779867,
+            "queries": 1923
+          },
+          "text": {
+            "n": 2665,
+            "ties": 287,
+            "win": 0.6834896810506567,
+            "query_macro": 0.6711053889486027,
+            "queries": 1923
+          },
+          "image": {
+            "n": 2665,
+            "ties": 1420,
+            "win": 0.551219512195122,
+            "query_macro": 0.5441540172429408,
+            "queries": 1923
+          },
+          "both": {
+            "n": 2665,
+            "ties": 193,
+            "win": 0.6864915572232645,
+            "query_macro": 0.6748878836827354,
+            "queries": 1923
+          },
+          "global_idf": {
+            "n": 2665,
+            "ties": 193,
+            "win": 0.6744840525328331,
+            "query_macro": 0.664229108125364,
+            "queries": 1923
+          },
+          "role_idf": {
+            "n": 2665,
+            "ties": 193,
+            "win": 0.6789868667917448,
+            "query_macro": 0.6663029313380328,
+            "queries": 1923
+          },
+          "global_lift": {
+            "n": 2665,
+            "ties": 193,
+            "win": 0.6834896810506567,
+            "query_macro": 0.6717008673131918,
+            "queries": 1923
+          },
+          "quarter_image": {
+            "n": 2665,
+            "ties": 193,
+            "win": 0.6902439024390243,
+            "query_macro": 0.6785594143823473,
+            "queries": 1923
+          },
+          "novel_raw": {
+            "n": 4746,
+            "ties": 338,
+            "win": 0.8236409608091024,
+            "query_macro": 0.829913542811954,
+            "queries": 1979
+          },
+          "novel_text": {
+            "n": 4746,
+            "ties": 389,
+            "win": 0.823535608933839,
+            "query_macro": 0.8244359316250993,
+            "queries": 1979
+          },
+          "novel_image": {
+            "n": 4746,
+            "ties": 2313,
+            "win": 0.6376949009692372,
+            "query_macro": 0.6224480994426959,
+            "queries": 1979
+          },
+          "novel_both": {
+            "n": 4746,
+            "ties": 227,
+            "win": 0.8361778339654445,
+            "query_macro": 0.8339479630123147,
+            "queries": 1979
+          },
+          "novel_global_idf": {
+            "n": 4746,
+            "ties": 227,
+            "win": 0.8675726927939317,
+            "query_macro": 0.8627357647696997,
+            "queries": 1979
+          },
+          "novel_role_idf": {
+            "n": 4746,
+            "ties": 227,
+            "win": 0.8330172777075432,
+            "query_macro": 0.827528511112985,
+            "queries": 1979
+          },
+          "novel_global_lift": {
+            "n": 4746,
+            "ties": 227,
+            "win": 0.8686262115465655,
+            "query_macro": 0.8599517275904587,
+            "queries": 1979
+          },
+          "novel_quarter_image": {
+            "n": 4746,
+            "ties": 227,
+            "win": 0.8429203539823009,
+            "query_macro": 0.8410734663310069,
+            "queries": 1979
+          }
+        },
+        "shuffle": {
+          "raw": {
+            "n": 2665,
+            "ties": 550,
+            "win": 0.49193245778611633,
+            "query_macro": 0.48808864692250026,
+            "queries": 1923
+          },
+          "text": {
+            "n": 2665,
+            "ties": 497,
+            "win": 0.4924953095684803,
+            "query_macro": 0.4980507972122637,
+            "queries": 1923
+          },
+          "image": {
+            "n": 2665,
+            "ties": 1699,
+            "win": 0.49774859287054407,
+            "query_macro": 0.4933263499371144,
+            "queries": 1923
+          },
+          "both": {
+            "n": 2665,
+            "ties": 381,
+            "win": 0.4939962476547842,
+            "query_macro": 0.4947149913413564,
+            "queries": 1923
+          },
+          "global_idf": {
+            "n": 2665,
+            "ties": 381,
+            "win": 0.4921200750469043,
+            "query_macro": 0.4898234940941649,
+            "queries": 1923
+          },
+          "role_idf": {
+            "n": 2665,
+            "ties": 381,
+            "win": 0.49437148217636023,
+            "query_macro": 0.49133117344895816,
+            "queries": 1923
+          },
+          "global_lift": {
+            "n": 2665,
+            "ties": 381,
+            "win": 0.49324577861163227,
+            "query_macro": 0.493042670480268,
+            "queries": 1923
+          },
+          "quarter_image": {
+            "n": 2665,
+            "ties": 381,
+            "win": 0.4951219512195122,
+            "query_macro": 0.49693670502952875,
+            "queries": 1923
+          },
+          "novel_raw": {
+            "n": 4746,
+            "ties": 545,
+            "win": 0.5100084281500211,
+            "query_macro": 0.5142889674904466,
+            "queries": 1979
+          },
+          "novel_text": {
+            "n": 4746,
+            "ties": 554,
+            "win": 0.5014749262536873,
+            "query_macro": 0.4979357485574481,
+            "queries": 1979
+          },
+          "novel_image": {
+            "n": 4746,
+            "ties": 2511,
+            "win": 0.5034766118836915,
+            "query_macro": 0.5060017366239711,
+            "queries": 1979
+          },
+          "novel_both": {
+            "n": 4746,
+            "ties": 367,
+            "win": 0.5011588706278972,
+            "query_macro": 0.4996241118110557,
+            "queries": 1979
+          },
+          "novel_global_idf": {
+            "n": 4746,
+            "ties": 366,
+            "win": 0.5103244837758112,
+            "query_macro": 0.5061120380143719,
+            "queries": 1979
+          },
+          "novel_role_idf": {
+            "n": 4746,
+            "ties": 367,
+            "win": 0.5074799831436999,
+            "query_macro": 0.503369099451362,
+            "queries": 1979
+          },
+          "novel_global_lift": {
+            "n": 4746,
+            "ties": 366,
+            "win": 0.500842815002107,
+            "query_macro": 0.5020069105091428,
+            "queries": 1979
+          },
+          "novel_quarter_image": {
+            "n": 4746,
+            "ties": 367,
+            "win": 0.5041087231352718,
+            "query_macro": 0.5011702449997724,
+            "queries": 1979
+          }
+        }
+      }
+    }
+  ],
+  "MKG-Y": [
+    {
+      "seed": 2024,
+      "rows": 21310,
+      "unique": 21310,
+      "entities": 15000,
+      "relations": 28,
+      "availability": [
+        [
+          "(False, False)",
+          118
+        ],
+        [
+          "(False, True)",
+          2566
+        ],
+        [
+          "(True, False)",
+          644
+        ],
+        [
+          "(True, True)",
+          11672
+        ]
+      ],
+      "multi_query_count": 9249,
+      "total_queries": 22787,
+      "multi_directed": 29082,
+      "held_directed": 8524,
+      "coverage": {
+        "warm": 5336,
+        "cold": 3188,
+        "cold_seen_role": 2136,
+        "cold_matched": 2098,
+        "cold_matched_H": 1293,
+        "warm_seen_role": 3200,
+        "warm_matched": 3194,
+        "warm_matched_T": 1596,
+        "warm_matched_H": 1598,
+        "cold_matched_T": 805,
+        "novel_matched": 2136
+      },
+      "scores": {
+        "real": {
+          "raw": {
+            "n": 3194,
+            "ties": 419,
+            "win": 0.6557608015028178,
+            "query_macro": 0.6550790754257908,
+            "queries": 2740
+          },
+          "text": {
+            "n": 3194,
+            "ties": 1052,
+            "win": 0.6590482154038823,
+            "query_macro": 0.6571593673965936,
+            "queries": 2740
+          },
+          "image": {
+            "n": 3194,
+            "ties": 661,
+            "win": 0.5947088290544772,
+            "query_macro": 0.5914841849148419,
+            "queries": 2740
+          },
+          "both": {
+            "n": 3194,
+            "ties": 257,
+            "win": 0.6923919849718222,
+            "query_macro": 0.6895924574209246,
+            "queries": 2740
+          },
+          "global_idf": {
+            "n": 3194,
+            "ties": 257,
+            "win": 0.6842517219787101,
+            "query_macro": 0.6815632603406326,
+            "queries": 2740
+          },
+          "role_idf": {
+            "n": 3194,
+            "ties": 257,
+            "win": 0.6914527238572323,
+            "query_macro": 0.6893795620437956,
+            "queries": 2740
+          },
+          "global_lift": {
+            "n": 3194,
+            "ties": 257,
+            "win": 0.6880087664370695,
+            "query_macro": 0.6855778588807786,
+            "queries": 2740
+          },
+          "quarter_image": {
+            "n": 3194,
+            "ties": 257,
+            "win": 0.6952097683155918,
+            "query_macro": 0.6925121654501216,
+            "queries": 2740
+          },
+          "novel_raw": {
+            "n": 2136,
+            "ties": 190,
+            "win": 0.8281835205992509,
+            "query_macro": 0.822716329330086,
+            "queries": 1701
+          },
+          "novel_text": {
+            "n": 2136,
+            "ties": 467,
+            "win": 0.716058052434457,
+            "query_macro": 0.7137111223090059,
+            "queries": 1701
+          },
+          "novel_image": {
+            "n": 2136,
+            "ties": 415,
+            "win": 0.7516385767790262,
+            "query_macro": 0.7420816886425352,
+            "queries": 1701
+          },
+          "novel_both": {
+            "n": 2136,
+            "ties": 117,
+            "win": 0.8237359550561798,
+            "query_macro": 0.8158772150835643,
+            "queries": 1701
+          },
+          "novel_global_idf": {
+            "n": 2136,
+            "ties": 116,
+            "win": 0.8520599250936329,
+            "query_macro": 0.8421845693009714,
+            "queries": 1701
+          },
+          "novel_role_idf": {
+            "n": 2136,
+            "ties": 117,
+            "win": 0.8260767790262172,
+            "query_macro": 0.8186248985190784,
+            "queries": 1701
+          },
+          "novel_global_lift": {
+            "n": 2136,
+            "ties": 116,
+            "win": 0.8473782771535581,
+            "query_macro": 0.839437585733882,
+            "queries": 1701
+          },
+          "novel_quarter_image": {
+            "n": 2136,
+            "ties": 117,
+            "win": 0.8017322097378277,
+            "query_macro": 0.7954603034629489,
+            "queries": 1701
+          }
+        },
+        "shuffle": {
+          "raw": {
+            "n": 3194,
+            "ties": 777,
+            "win": 0.5054790231684408,
+            "query_macro": 0.5052402676399027,
+            "queries": 2740
+          },
+          "text": {
+            "n": 3194,
+            "ties": 1118,
+            "win": 0.4865372573575454,
+            "query_macro": 0.48603406326034065,
+            "queries": 2740
+          },
+          "image": {
+            "n": 3194,
+            "ties": 1435,
+            "win": 0.5007827175954915,
+            "query_macro": 0.5031934306569343,
+            "queries": 2740
+          },
+          "both": {
+            "n": 3194,
+            "ties": 596,
+            "win": 0.4940513462742642,
+            "query_macro": 0.4950334549878346,
+            "queries": 2740
+          },
+          "global_idf": {
+            "n": 3194,
+            "ties": 595,
+            "win": 0.49139010644959297,
+            "query_macro": 0.4933485401459854,
+            "queries": 2740
+          },
+          "role_idf": {
+            "n": 3194,
+            "ties": 596,
+            "win": 0.49092047589229804,
+            "query_macro": 0.493044403892944,
+            "queries": 2740
+          },
+          "global_lift": {
+            "n": 3194,
+            "ties": 595,
+            "win": 0.49452097683155916,
+            "query_macro": 0.49552007299270073,
+            "queries": 2740
+          },
+          "quarter_image": {
+            "n": 3194,
+            "ties": 596,
+            "win": 0.49561678146524735,
+            "query_macro": 0.4948813868613139,
+            "queries": 2740
+          },
+          "novel_raw": {
+            "n": 2136,
+            "ties": 352,
+            "win": 0.5046816479400749,
+            "query_macro": 0.5083532795834383,
+            "queries": 1701
+          },
+          "novel_text": {
+            "n": 2136,
+            "ties": 508,
+            "win": 0.50187265917603,
+            "query_macro": 0.5010162089527169,
+            "queries": 1701
+          },
+          "novel_image": {
+            "n": 2136,
+            "ties": 765,
+            "win": 0.5030430711610487,
+            "query_macro": 0.5019561322471375,
+            "queries": 1701
+          },
+          "novel_both": {
+            "n": 2136,
+            "ties": 246,
+            "win": 0.5088951310861424,
+            "query_macro": 0.5049526189076453,
+            "queries": 1701
+          },
+          "novel_global_idf": {
+            "n": 2136,
+            "ties": 245,
+            "win": 0.49976591760299627,
+            "query_macro": 0.4977663699224546,
+            "queries": 1701
+          },
+          "novel_role_idf": {
+            "n": 2136,
+            "ties": 246,
+            "win": 0.5009363295880149,
+            "query_macro": 0.4986482041376221,
+            "queries": 1701
+          },
+          "novel_global_lift": {
+            "n": 2136,
+            "ties": 245,
+            "win": 0.5086610486891385,
+            "query_macro": 0.5046096833795246,
+            "queries": 1701
+          },
+          "novel_quarter_image": {
+            "n": 2136,
+            "ties": 246,
+            "win": 0.5074906367041199,
+            "query_macro": 0.5052024719352761,
+            "queries": 1701
+          }
+        }
+      }
+    },
+    {
+      "seed": 2025,
+      "rows": 21310,
+      "unique": 21310,
+      "entities": 15000,
+      "relations": 28,
+      "availability": [
+        [
+          "(False, False)",
+          118
+        ],
+        [
+          "(False, True)",
+          2566
+        ],
+        [
+          "(True, False)",
+          644
+        ],
+        [
+          "(True, True)",
+          11672
+        ]
+      ],
+      "multi_query_count": 9249,
+      "total_queries": 22787,
+      "multi_directed": 29082,
+      "held_directed": 8524,
+      "coverage": {
+        "warm": 5381,
+        "warm_seen_role": 3296,
+        "warm_matched": 3285,
+        "warm_matched_T": 1643,
+        "warm_matched_H": 1642,
+        "cold": 3143,
+        "cold_seen_role": 2085,
+        "cold_matched": 2036,
+        "cold_matched_T": 785,
+        "cold_matched_H": 1251,
+        "novel_matched": 2085
+      },
+      "scores": {
+        "real": {
+          "raw": {
+            "n": 3285,
+            "ties": 445,
+            "win": 0.6707762557077626,
+            "query_macro": 0.6693973586575445,
+            "queries": 2798
+          },
+          "text": {
+            "n": 3285,
+            "ties": 1064,
+            "win": 0.6645357686453577,
+            "query_macro": 0.6645027060145001,
+            "queries": 2798
+          },
+          "image": {
+            "n": 3285,
+            "ties": 701,
+            "win": 0.6016742770167428,
+            "query_macro": 0.6030889410803635,
+            "queries": 2798
+          },
+          "both": {
+            "n": 3285,
+            "ties": 274,
+            "win": 0.7022831050228311,
+            "query_macro": 0.7031523367030872,
+            "queries": 2798
+          },
+          "global_idf": {
+            "n": 3285,
+            "ties": 274,
+            "win": 0.6910197869101978,
+            "query_macro": 0.6928916062493617,
+            "queries": 2798
+          },
+          "role_idf": {
+            "n": 3285,
+            "ties": 274,
+            "win": 0.7007610350076103,
+            "query_macro": 0.7033846454950815,
+            "queries": 2798
+          },
+          "global_lift": {
+            "n": 3285,
+            "ties": 274,
+            "win": 0.6919330289193303,
+            "query_macro": 0.6916951734231934,
+            "queries": 2798
+          },
+          "quarter_image": {
+            "n": 3285,
+            "ties": 274,
+            "win": 0.708675799086758,
+            "query_macro": 0.7101513836413765,
+            "queries": 2798
+          },
+          "novel_raw": {
+            "n": 2085,
+            "ties": 171,
+            "win": 0.8390887290167865,
+            "query_macro": 0.8302609668378433,
+            "queries": 1652
+          },
+          "novel_text": {
+            "n": 2085,
+            "ties": 403,
+            "win": 0.7163069544364509,
+            "query_macro": 0.7140389826073845,
+            "queries": 1652
+          },
+          "novel_image": {
+            "n": 2085,
+            "ties": 411,
+            "win": 0.7541966426858513,
+            "query_macro": 0.7394157597850092,
+            "queries": 1652
+          },
+          "novel_both": {
+            "n": 2085,
+            "ties": 97,
+            "win": 0.8256594724220624,
+            "query_macro": 0.8152601131717354,
+            "queries": 1652
+          },
+          "novel_global_idf": {
+            "n": 2085,
+            "ties": 97,
+            "win": 0.858273381294964,
+            "query_macro": 0.8495076453006235,
+            "queries": 1652
+          },
+          "novel_role_idf": {
+            "n": 2085,
+            "ties": 97,
+            "win": 0.8294964028776979,
+            "query_macro": 0.8216990838056213,
+            "queries": 1652
+          },
+          "novel_global_lift": {
+            "n": 2085,
+            "ties": 97,
+            "win": 0.8510791366906475,
+            "query_macro": 0.8400707545078006,
+            "queries": 1652
+          },
+          "novel_quarter_image": {
+            "n": 2085,
+            "ties": 97,
+            "win": 0.8103117505995204,
+            "query_macro": 0.8034725363417857,
+            "queries": 1652
+          }
+        },
+        "shuffle": {
+          "raw": {
+            "n": 3285,
+            "ties": 784,
+            "win": 0.506544901065449,
+            "query_macro": 0.5082188808332483,
+            "queries": 2798
+          },
+          "text": {
+            "n": 3285,
+            "ties": 1135,
+            "win": 0.4984779299847793,
+            "query_macro": 0.496671517070016,
+            "queries": 2798
+          },
+          "image": {
+            "n": 3285,
+            "ties": 1471,
+            "win": 0.5039573820395739,
+            "query_macro": 0.5041530514993703,
+            "queries": 2798
+          },
+          "both": {
+            "n": 3285,
+            "ties": 607,
+            "win": 0.5054794520547945,
+            "query_macro": 0.5065416624119269,
+            "queries": 2798
+          },
+          "global_idf": {
+            "n": 3285,
+            "ties": 607,
+            "win": 0.506392694063927,
+            "query_macro": 0.5076053473569556,
+            "queries": 2798
+          },
+          "role_idf": {
+            "n": 3285,
+            "ties": 607,
+            "win": 0.5060882800608828,
+            "query_macro": 0.5074862146431124,
+            "queries": 2798
+          },
+          "global_lift": {
+            "n": 3285,
+            "ties": 607,
+            "win": 0.504261796042618,
+            "query_macro": 0.5052907689165731,
+            "queries": 2798
+          },
+          "quarter_image": {
+            "n": 3285,
+            "ties": 607,
+            "win": 0.5015220700152208,
+            "query_macro": 0.4996855747302495,
+            "queries": 2798
+          },
+          "novel_raw": {
+            "n": 2085,
+            "ties": 343,
+            "win": 0.5086330935251798,
+            "query_macro": 0.5090350579606028,
+            "queries": 1652
+          },
+          "novel_text": {
+            "n": 2085,
+            "ties": 463,
+            "win": 0.503357314148681,
+            "query_macro": 0.5026569526115531,
+            "queries": 1652
+          },
+          "novel_image": {
+            "n": 2085,
+            "ties": 763,
+            "win": 0.5057553956834533,
+            "query_macro": 0.5104315226742587,
+            "queries": 1652
+          },
+          "novel_both": {
+            "n": 2085,
+            "ties": 230,
+            "win": 0.5050359712230216,
+            "query_macro": 0.5105347941001694,
+            "queries": 1652
+          },
+          "novel_global_idf": {
+            "n": 2085,
+            "ties": 229,
+            "win": 0.5014388489208633,
+            "query_macro": 0.5046409502523304,
+            "queries": 1652
+          },
+          "novel_role_idf": {
+            "n": 2085,
+            "ties": 230,
+            "win": 0.505515587529976,
+            "query_macro": 0.5104098484243763,
+            "queries": 1652
+          },
+          "novel_global_lift": {
+            "n": 2085,
+            "ties": 229,
+            "win": 0.50431654676259,
+            "query_macro": 0.5079741283736441,
+            "queries": 1652
+          },
+          "novel_quarter_image": {
+            "n": 2085,
+            "ties": 230,
+            "win": 0.5064748201438849,
+            "query_macro": 0.509045534771927,
+            "queries": 1652
+          }
+        }
+      }
+    },
+    {
+      "seed": 2026,
+      "rows": 21310,
+      "unique": 21310,
+      "entities": 15000,
+      "relations": 28,
+      "availability": [
+        [
+          "(False, False)",
+          118
+        ],
+        [
+          "(False, True)",
+          2566
+        ],
+        [
+          "(True, False)",
+          644
+        ],
+        [
+          "(True, True)",
+          11672
+        ]
+      ],
+      "multi_query_count": 9249,
+      "total_queries": 22787,
+      "multi_directed": 29082,
+      "held_directed": 8524,
+      "coverage": {
+        "cold": 3202,
+        "warm": 5322,
+        "warm_seen_role": 3216,
+        "warm_matched": 3208,
+        "warm_matched_T": 1605,
+        "warm_matched_H": 1603,
+        "cold_seen_role": 2106,
+        "cold_matched": 2069,
+        "cold_matched_H": 1275,
+        "cold_matched_T": 794,
+        "novel_matched": 2106
+      },
+      "scores": {
+        "real": {
+          "raw": {
+            "n": 3208,
+            "ties": 457,
+            "win": 0.6725374064837906,
+            "query_macro": 0.6637599024984765,
+            "queries": 2735
+          },
+          "text": {
+            "n": 3208,
+            "ties": 1054,
+            "win": 0.6614713216957606,
+            "query_macro": 0.6519347958561853,
+            "queries": 2735
+          },
+          "image": {
+            "n": 3208,
+            "ties": 708,
+            "win": 0.6031795511221946,
+            "query_macro": 0.5977178549664839,
+            "queries": 2735
+          },
+          "both": {
+            "n": 3208,
+            "ties": 267,
+            "win": 0.6924875311720698,
+            "query_macro": 0.6838086532602072,
+            "queries": 2735
+          },
+          "global_idf": {
+            "n": 3208,
+            "ties": 267,
+            "win": 0.684071072319202,
+            "query_macro": 0.674704448507008,
+            "queries": 2735
+          },
+          "role_idf": {
+            "n": 3208,
+            "ties": 267,
+            "win": 0.6949812967581047,
+            "query_macro": 0.6860390006093845,
+            "queries": 2735
+          },
+          "global_lift": {
+            "n": 3208,
+            "ties": 267,
+            "win": 0.6850062344139651,
+            "query_macro": 0.6762888482632541,
+            "queries": 2735
+          },
+          "quarter_image": {
+            "n": 3208,
+            "ties": 267,
+            "win": 0.7030860349127181,
+            "query_macro": 0.6916270566727605,
+            "queries": 2735
+          },
+          "novel_raw": {
+            "n": 2106,
+            "ties": 175,
+            "win": 0.850664767331434,
+            "query_macro": 0.8474139895192527,
+            "queries": 1672
+          },
+          "novel_text": {
+            "n": 2106,
+            "ties": 429,
+            "win": 0.7443019943019943,
+            "query_macro": 0.7386897641831852,
+            "queries": 1672
+          },
+          "novel_image": {
+            "n": 2106,
+            "ties": 409,
+            "win": 0.7561728395061729,
+            "query_macro": 0.7448144508999772,
+            "queries": 1672
+          },
+          "novel_both": {
+            "n": 2106,
+            "ties": 112,
+            "win": 0.8395061728395061,
+            "query_macro": 0.8302104693552061,
+            "queries": 1672
+          },
+          "novel_global_idf": {
+            "n": 2106,
+            "ties": 112,
+            "win": 0.8703703703703703,
+            "query_macro": 0.8680137844611528,
+            "queries": 1672
+          },
+          "novel_role_idf": {
+            "n": 2106,
+            "ties": 112,
+            "win": 0.8414055080721747,
+            "query_macro": 0.8356672932330828,
+            "queries": 1672
+          },
+          "novel_global_lift": {
+            "n": 2106,
+            "ties": 112,
+            "win": 0.8679962013295347,
+            "query_macro": 0.8637331966279335,
+            "queries": 1672
+          },
+          "novel_quarter_image": {
+            "n": 2106,
+            "ties": 112,
+            "win": 0.8224121557454891,
+            "query_macro": 0.8154149578491684,
+            "queries": 1672
+          }
+        },
+        "shuffle": {
+          "raw": {
+            "n": 3208,
+            "ties": 770,
+            "win": 0.49345386533665836,
+            "query_macro": 0.4938695917123705,
+            "queries": 2735
+          },
+          "text": {
+            "n": 3208,
+            "ties": 1114,
+            "win": 0.5081047381546134,
+            "query_macro": 0.5102650822669105,
+            "queries": 2735
+          },
+          "image": {
+            "n": 3208,
+            "ties": 1447,
+            "win": 0.4945448877805486,
+            "query_macro": 0.49292199878123094,
+            "queries": 2735
+          },
+          "both": {
+            "n": 3208,
+            "ties": 594,
+            "win": 0.4956359102244389,
+            "query_macro": 0.49517367458866546,
+            "queries": 2735
+          },
+          "global_idf": {
+            "n": 3208,
+            "ties": 594,
+            "win": 0.48753117206982544,
+            "query_macro": 0.4876051188299817,
+            "queries": 2735
+          },
+          "role_idf": {
+            "n": 3208,
+            "ties": 594,
+            "win": 0.4890897755610973,
+            "query_macro": 0.4885923217550274,
+            "queries": 2735
+          },
+          "global_lift": {
+            "n": 3208,
+            "ties": 594,
+            "win": 0.4956359102244389,
+            "query_macro": 0.49547836684948204,
+            "queries": 2735
+          },
+          "quarter_image": {
+            "n": 3208,
+            "ties": 594,
+            "win": 0.5056109725685786,
+            "query_macro": 0.5070322973796465,
+            "queries": 2735
+          },
+          "novel_raw": {
+            "n": 2106,
+            "ties": 356,
+            "win": 0.4928774928774929,
+            "query_macro": 0.4911134370015949,
+            "queries": 1672
+          },
+          "novel_text": {
+            "n": 2106,
+            "ties": 483,
+            "win": 0.4902659069325736,
+            "query_macro": 0.48598698450672134,
+            "queries": 1672
+          },
+          "novel_image": {
+            "n": 2106,
+            "ties": 761,
+            "win": 0.5026115859449193,
+            "query_macro": 0.5048252734107997,
+            "queries": 1672
+          },
+          "novel_both": {
+            "n": 2106,
+            "ties": 233,
+            "win": 0.4973884140550807,
+            "query_macro": 0.4979800353155616,
+            "queries": 1672
+          },
+          "novel_global_idf": {
+            "n": 2106,
+            "ties": 230,
+            "win": 0.4976258309591643,
+            "query_macro": 0.4980483880154933,
+            "queries": 1672
+          },
+          "novel_role_idf": {
+            "n": 2106,
+            "ties": 233,
+            "win": 0.498338081671415,
+            "query_macro": 0.4984371439963545,
+            "queries": 1672
+          },
+          "novel_global_lift": {
+            "n": 2106,
+            "ties": 230,
+            "win": 0.4990503323836657,
+            "query_macro": 0.498414359763044,
+            "queries": 1672
+          },
+          "novel_quarter_image": {
+            "n": 2106,
+            "ties": 233,
+            "win": 0.491690408357075,
+            "query_macro": 0.48692113807245385,
+            "queries": 1672
+          }
+        }
+      }
+    }
+  ]
+}

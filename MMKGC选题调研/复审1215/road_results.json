@@ -1,0 +1,126 @@
+{
+  "sources": {
+    "road.zip": "https://codeload.github.com/ICDM-UESTC/ROAD/zip/571c6722923c6e9d5976f6c8492857d9d77feab4",
+    "road-w-text.pth": "https://drive.google.com/uc?export=download&id=1itDPa0-IDMLmjT-o3VZ9uGwxGbvE9t7x",
+    "road-w-img.pth": "https://drive.google.com/uc?export=download&id=1pG59gJfabMfPZvehnfbCdJQR85WxByl3",
+    "road-y-text.pth": "https://drive.google.com/uc?export=download&id=1cxX73cZhCz7FzgqMxJBh7uamibMSf6uh",
+    "road-y-img.pth": "https://drive.google.com/uc?export=download&id=15quf8XLVaJ0VbZkx8QGIFYkvmHWepo_T"
+  },
+  "sha256": {
+    "road.zip": "2143ca7941342a7e0d1ebea43b60e872e9ed94aada2353296e4379074c101628",
+    "road-w-text.pth": "13b765b5bddceaefeebe1ce5b2e99e4b6e0cffe2539a3d2490adcfefde012a2e",
+    "road-w-img.pth": "9cf9346fb7bcd1d7027a35a8e8bc637ca42f38b72e48f11495ef8c9c9d880afc",
+    "road-y-text.pth": "a736a6c2506de6dab31ed83552c401f74543e14d2d1ddc650ad27702a69aa37e",
+    "road-y-img.pth": "d461c913ef25c744fc473e1f6473e9e3940116d16ae2290ab5972c2321bae4a7"
+  },
+  "MKG-W": {
+    "entities": 15000,
+    "relations": 169,
+    "same_uri_map": true,
+    "train": {
+      "n": 34196,
+      "same_order": true,
+      "same_multiset": true,
+      "overlap": 34196
+    },
+    "valid": {
+      "n": 4276,
+      "same_order": true,
+      "same_multiset": true,
+      "overlap": 4276
+    },
+    "test": {
+      "n": 4274,
+      "same_order": true,
+      "same_multiset": true,
+      "overlap": 4274
+    },
+    "img": {
+      "dim": 383,
+      "nonzero": 14463,
+      "zero": 537,
+      "both": 8959,
+      "token_only": 0,
+      "road_only": 5504,
+      "neither": 537,
+      "unique_nonzero": 14460
+    },
+    "text": {
+      "dim": 384,
+      "nonzero": 14149,
+      "zero": 851,
+      "both": 14149,
+      "token_only": 1,
+      "road_only": 0,
+      "neither": 850,
+      "unique_nonzero": 14149
+    },
+    "both_nonzero": 13670
+  },
+  "MKG-Y": {
+    "entities": 15000,
+    "relations": 28,
+    "same_uri_map": true,
+    "train": {
+      "n": 21310,
+      "same_order": true,
+      "same_multiset": true,
+      "overlap": 21310
+    },
+    "valid": {
+      "n": 2665,
+      "same_order": true,
+      "same_multiset": true,
+      "overlap": 2665
+    },
+    "test": {
+      "n": 2663,
+      "same_order": true,
+      "same_multiset": true,
+      "overlap": 2663
+    },
+    "img": {
+      "dim": 383,
+      "nonzero": 14244,
+      "zero": 756,
+      "both": 14238,
+      "token_only": 0,
+      "road_only": 6,
+      "neither": 756,
+      "unique_nonzero": 14216
+    },
+    "text": {
+      "dim": 384,
+      "nonzero": 12316,
+      "zero": 2684,
+      "both": 12316,
+      "token_only": 0,
+      "road_only": 0,
+      "neither": 2684,
+      "unique_nonzero": 12316
+    },
+    "both_nonzero": 11678
+  },
+  "DB15K": {
+    "entities": 12842,
+    "relations": 279,
+    "train": {
+      "n": 79222,
+      "same_order": true,
+      "same_multiset": true,
+      "overlap": 79222
+    },
+    "valid": {
+      "n": 9904,
+      "same_order": true,
+      "same_multiset": true,
+      "overlap": 9904
+    },
+    "test": {
+      "n": 9902,
+      "same_order": true,
+      "same_multiset": true,
+      "overlap": 9902
+    }
+  }
+}

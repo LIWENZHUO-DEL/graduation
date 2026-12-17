@@ -1,0 +1,22 @@
+{
+  "commit": "c512d79625616eb35c12c3bb9c0cdf5b589c63a5",
+  "blobs": {
+    "data/DB15K/entities.txt": "8f81b2f0277c0a0810f95813aec12ed6d3caebd3",
+    "data/DB15K/relations.txt": "aba8c43b3a8c03360521100a2f3042a37583b900",
+    "data/DB15K/train.txt": "e33a34a7e1c9fff9080293e7f9cae07ce576430b",
+    "data/MKG-W/entities.txt": "3d00adb2baa7d1485325bd72af227a5ee77f1e9b",
+    "data/MKG-W/entity2id.txt": "a986368a235b34b9e42358156d1f4664c59b8d72",
+    "data/MKG-W/relations.txt": "0b2f75553094b190c07a84a1887e9d283ff867e8",
+    "data/MKG-W/train.txt": "7420d68bad79d0be60e773fe20be34f3818aa112",
+    "data/MKG-Y/entities.txt": "3d00adb2baa7d1485325bd72af227a5ee77f1e9b",
+    "data/MKG-Y/entity2id.txt": "6a581c7f93b1913e9e48c683026fd04b9f95e6f3",
+    "data/MKG-Y/relations.txt": "90a65cc8be671d960975997a8699e9cbf47c788f",
+    "data/MKG-Y/train.txt": "4a51582c529c1041b442d4d86707b8a0530ffb51",
+    "tokens/DB15K-textual.json": "47f20281803d67791ef9bce39e68431122e1c197",
+    "tokens/DB15K-visual.json.zip": "0c209ee97d0f8b850ff9330d26d5b107e71e1ee1",
+    "tokens/MKG-W-textual.json": "3dcf632413600f0a3817f0c4e511c066e265d0f6",
+    "tokens/MKG-W-visual.json.zip": "67d7c1c527b3a925506a01ccc5ec001069e2a873",
+    "tokens/MKG-Y-textual-llama.json": "266e4acfbef97a93cb523fff95112f24076b6c6e",
+    "tokens/MKG-Y-visual.json.zip": "94f2dd00422b9a6f142c13298df97c272e8188df"
+  }
+}
